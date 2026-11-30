@@ -40,7 +40,7 @@
 
 ![image](https://github.com/Bebesova/lab_bd/blob/main/3/10.png)
 
-Резервная копия базы посмотрели количество записей в таблицах базы edu_rental до удаления.
+Посмотрели количество записей в таблицах базы edu_rental до удаления.
 
 ![image](https://github.com/Bebesova/lab_bd/blob/main/3/10.1.png)
 
