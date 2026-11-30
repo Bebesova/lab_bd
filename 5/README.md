@@ -14,7 +14,7 @@
 
 Здесь вывели сделки, где количество товара больше 10 или стоимость больше 1000.
 
-![image](https://github.com/Bebesova/lab_bd/blob/main/5/3.png)
+![image](https://github.com/Bebesova/lab_bd/blob/main/5/3.1.png)
 
 Задание 4
 
