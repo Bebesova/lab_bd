@@ -22,7 +22,6 @@
 ![image](https://github.com/Bebesova/lab_bd/blob/main/8/5.png)
 
 2. Триггер
-Создание триггера
 
 Здесь создали функцию set_price_at_moment и триггер trg_set_price. Перед добавлением записи в deal_item цена товара автоматически берётся из таблицы product и записывается в price_at_moment.
 
