@@ -21,11 +21,11 @@
 
 Здесь вывели покупателей отдельно с серией и номером паспорта.
 
-![image](https://github.com/Bebesova/lab_bd/blob/main/7/6.1.png)
+![image](https://github.com/Bebesova/lab_bd/blob/main/9/6.1.png)
 
 Здесь через сделку добрались до покупателя и получили номер его паспорта.
 
-![image](https://github.com/Bebesova/lab_bd/blob/main/7/6.2.png)
+![image](https://github.com/Bebesova/lab_bd/blob/main/9/6.2.png)
 
 Здесь выбрали людей, у которых серия паспорта начинается с 65.
-![image](https://github.com/Bebesova/lab_bd/blob/main/7/6.3.png)
+![image](https://github.com/Bebesova/lab_bd/blob/main/9/6.3.png)
